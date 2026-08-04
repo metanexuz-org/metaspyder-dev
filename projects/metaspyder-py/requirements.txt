@@ -1,0 +1,8 @@
+beautifulsoup4>=4.12,<5
+playwright>=1.45,<2
+requests>=2.32,<3
+pyyaml
+pyjson
+textual
+tqdm
+rich
